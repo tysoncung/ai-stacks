@@ -132,6 +132,7 @@ Welcome to AI Stacks - your ultimate resource for discovering and implementing A
 - **[Amazon Q Developer](https://aws.amazon.com/q/developer/)** - AWS's coding companion
 - **[Continue](https://continue.dev/)** - Open-source AI code assistant
 - **[Aider](https://github.com/paul-gauthier/aider)** - AI pair programming in terminal
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Testing & Debugging
 
